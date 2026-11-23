@@ -1,65 +1,26 @@
-<h1 align="center">Ahmed Ibrahim Ayad</h1>
+# Ahmed Ibrahim Ayad
 
-<p align="center">
-  <strong>Software Engineer — Backend, Cloud & Applied AI</strong><br>
-  Alexandria, Egypt · AWS Certified Cloud Practitioner
-</p>
+**Software Engineer | Backend Engineering | Cloud Architecture | Applied AI & Data Science**
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/ahmedabouayad/">
-    <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn">
-  </a>
-  <a href="mailto:ahmed.ibrahim01974@gmail.com">
-    <img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email">
-  </a>
-  <a href="https://codeforces.com/profile/Abou_3yad">
-    <img src="https://img.shields.io/badge/Codeforces-0d1117?style=for-the-badge&logo=codeforces&logoColor=1F8ACB" alt="Codeforces">
-  </a>
-  <a href="https://leetcode.com/u/a7med3yad/">
-    <img src="https://img.shields.io/badge/LeetCode-0d1117?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode">
-  </a>
-</p>
+Alexandria, Egypt · AWS Certified Cloud Practitioner · Computer & Data Science Student
 
 ---
 
-## About
+## About Me
 
-Software engineer focused on **secure backend systems, AWS infrastructure as code, and applied AI**. I build ASP.NET Core APIs with Clean Architecture, define cloud environments in Terraform, and am extending that foundation into LLM applications and event-driven systems.
+I'm a **Software Engineer focused on backend engineering, cloud architecture, and applied artificial intelligence**, with a growing interest in AI research, data science, and mathematical optimization.
 
-- Backend engineer on an enterprise HR management system at **Control Union** (C#, ASP.NET Core)
-- Built secured APIs (JWT, OAuth 2.0, RBAC, AES-256) and AWS stacks with private databases and SSM-only server access
-- B.Sc. in Computer and Data Science, **Alexandria University** (expected Jun 2027)
-- Currently training in Generative AI and Agentic AI through **DEPI** and building *The Analyst*, an LLM-based PDF analysis app
+I specialize in designing **secure, scalable backend systems** using C# and ASP.NET Core, developing RESTful APIs, implementing Clean Architecture, and deploying production applications on AWS.
 
----
+My experience also includes Python-based AI services, LLM integration, cloud-native deployment, distributed systems, and automated software testing.
 
-## Experience
+I'm currently expanding my knowledge in **AI agents, machine learning, advanced statistical analysis, time-series forecasting, Operations Research, and language model fine-tuning**, with an emphasis on building reliable and explainable AI systems.
 
-**Software Engineer, Backend — Control Union** · *Jul 2026 – Present*
-- Develop backend functionality for an enterprise HR management system using C# and ASP.NET Core.
-- Translate business requirements into application features, APIs, and database integration.
-- Work across Clean Architecture layers, automated testing, and deployment on AWS Lightsail.
-
-**Generative AI & Agentic AI Trainee — Digital Egypt Pioneers Initiative (DEPI)** · *Jul 2026 – Present*
-- Training in LLM API integration, RAG concepts, LangChain, LangGraph, and Hugging Face.
-- Building *The Analyst* as a graduation project (in progress).
-
-**Cloud Engineer Intern — National Telecommunication Institute (NTI)** · *Nov 2025 – Dec 2025*
-- Built AWS labs covering IAM, EC2, S3, RDS, and VPC networking with public/private subnets, route tables, and security groups.
-- Applied least-privilege IAM policies and defined infrastructure as code with Terraform.
-
-**Software Engineer Intern, Backend & DevOps — DEPI** · *Jun 2025 – Dec 2025*
-- Completed a seven-month ASP.NET full-stack program (C#, EF Core, SQL Server, Clean Architecture, AWS deployment).
-- Delivered 20+ REST endpoints secured with JWT and role-based access control for three user roles.
-- Created GitHub Actions CI/CD workflows for three environments.
-- Largest contributor to **Cartify** (183 of 303 commits) in a six-person team.
-
-**Software Engineer Intern — Alexandria Petroleum Company** · *Summer 2025*
-- Built and maintained RESTful APIs and worked on SQL Server schemas for internal enterprise workflows.
-
-**Technical Mentor (Freelance)** · *Oct 2024 – Present*
-- Mentored 50+ students in backend development, algorithms, statistics, and data science fundamentals.
-- Reviewed 100+ assignments with feedback on code quality and design.
+- **Backend Software Engineer** at Control Union.
+- **AWS Certified Cloud Practitioner** with experience in cloud architecture and Infrastructure as Code.
+- **Generative AI & Agentic AI Trainee** through the Digital Egypt Pioneers Initiative (DEPI).
+- **B.Sc. Computer and Data Science Student** at Alexandria University, expected June 2027.
+- **Technical Mentor** with experience supporting more than 50 students.
 
 ---
 
@@ -67,81 +28,113 @@ Software engineer focused on **secure backend systems, AWS infrastructure as cod
 
 | Area | Technologies |
 |---|---|
-| **Languages** | C#, Python, Java, C++, SQL, JavaScript, TypeScript |
-| **Backend** | ASP.NET Core, Web API, Entity Framework Core, REST design, FastAPI, LINQ |
-| **Architecture** | Clean / Onion Architecture, CQRS, MediatR, SOLID, Repository, Unit of Work, Strategy |
-| **Cloud & DevOps** | AWS (EC2, S3, RDS, VPC, IAM, Route 53, SSM, Cognito, CloudWatch, Lightsail), Terraform, Docker, GitHub Actions, Linux, Nginx |
-| **Data & Streaming** | Apache Kafka, Spark Structured Streaming, MQTT, Pandas, NumPy |
-| **Databases** | SQL Server, PostgreSQL, MySQL, query optimization |
-| **Security** | JWT, OAuth 2.0, RBAC, AES-256, email OTP |
-| **Frontend** | React, TypeScript, Vite, React Query, Tailwind CSS |
-| **ML / GenAI** | scikit-learn, PyTorch, Groq API · *studying:* RAG, LangChain, LangGraph, Hugging Face |
+| **Languages** | C#, Python, Dart, Java, C++, SQL, JavaScript, TypeScript |
+| **Backend** | ASP.NET Core 10, Web API, Entity Framework Core, FastAPI, LINQ, REST APIs |
+| **Architecture** | Clean Architecture, Onion Architecture, CQRS, MediatR, SOLID, Repository Pattern, Unit of Work, Microservices |
+| **AI Engineering** | Groq API, LLM Integration, Prompt Engineering, Structured Outputs, AI Service Architecture |
+| **Data Science** | Pandas, NumPy, Matplotlib, Seaborn, Data Cleaning, Statistical Analysis, Forecasting, Anomaly Detection |
+| **Machine Learning** | scikit-learn, PyTorch, Classification, Regression, KNN, SVM, Neural Networks |
+| **Frontend** | Flutter Web, Dart, React, TypeScript, Next.js, Vite, React Query, Tailwind CSS |
+| **Cloud** | AWS EC2, RDS, S3, VPC, IAM, Route 53, SSM, Cognito, CloudWatch, Lightsail |
+| **DevOps** | Docker, Docker Compose, Terraform, GitHub Actions, Linux, Bash, Nginx, Caddy |
+| **Databases** | PostgreSQL, SQL Server, MySQL, Redis, Database Design, Query Optimization |
+| **Data Engineering** | Apache Kafka, Spark Structured Streaming, MQTT |
+| **Security** | JWT, OAuth 2.0, RBAC, AES-256 Encryption, Email OTP |
+| **Testing** | Unit Testing, Integration Testing, API Testing, xUnit, Pytest, Flutter Testing |
+| **Research Interests** | Agentic AI, RAG, Fine-Tuning, LoRA/QLoRA, Operations Research, Explainable AI, Mathematical Optimization |
 
 ---
 
-## Selected Projects
+## Professional Experience
 
-### BlindIdea — Anonymous Team Collaboration Platform
-Teams share and rate ideas anonymously to reduce bias in evaluation.
-- 30+ endpoint ASP.NET Core API in a four-layer Clean Architecture; JWT (15-min access / 7-day refresh), email OTP with rate limiting, Google and GitHub OAuth 2.0.
-- Idea content encrypted with AES-256 (random IV per message); author IDs excluded from every API response.
-- AWS stack in Terraform (29 resource blocks): VPC, NAT gateway, EC2 behind Nginx, SQL Server on private RDS, S3 hosting, Route 53, SSM-based admin access with no open SSH port.
-- **Stack:** ASP.NET Core 10 · SQL Server · React · TypeScript · AWS · Terraform · Nginx
-- [Repository](https://github.com/a7med3yad)
+### Software Engineer — Backend | Control Union
+*Jul 2026 – Present*
 
-### Cartify — Multi-Vendor E-Commerce Platform
-Marketplace backend for customers, merchants, and admins, built with a six-person team.
-- 90+ REST endpoints across 15 controllers and 20+ EF Core entities; JWT and role-based authorization.
-- Multi-vendor product, variant, and inventory modeling; API in a public subnet and database in a private subnet.
-- **Stack:** ASP.NET Core 9 · SQL Server · AWS (EC2, RDS, S3, VPC)
+- Develop backend functionality for an enterprise Human Resources Management System using C# and ASP.NET Core.
+- Translate business requirements into secure RESTful APIs and database operations.
+- Work with Clean Architecture, Entity Framework Core, authentication, authorization, and backend testing.
 
-### Kafka & Spark E-Commerce Streaming Workshop
-Order events streamed end to end through Kafka and Spark.
-- API persists orders to SQL Server and publishes to Kafka; a Spark Structured Streaming consumer processes events and posts results back.
-- Orchestrated with Docker Compose; JWT, OTP, and refresh tokens; Next.js dashboard.
-- **Stack:** ASP.NET Core 10 · Kafka · Spark · Next.js · Docker Compose
+### Generative AI & Agentic AI Trainee | DEPI
+*Jul 2026 – Present*
 
-### LMS — Role-Based Learning Management Backend
-- 80+ endpoints across 11 controllers and 15 entities covering courses, assignments, exams, and enrollments.
-- Email OTP, JWT refresh tokens, Google and Facebook OAuth, role-based authorization.
-- **Stack:** ASP.NET Core · EF Core · SQL Server · [Repository](https://github.com/a7med3yad/LMS)
+- Study generative AI engineering, LLM integration, AI agents, and retrieval-augmented generation.
+- Explore LangChain, LangGraph, Hugging Face, and modern AI application architectures.
 
-### The Analyst — LLM Document Analysis *(in progress)*
-- Accepts uploaded PDFs and analyzes their content with LLMs through the Groq API; exploring Qwen models next.
-- **Stack:** Python · Groq API
+### Cloud Engineer Intern | NTI
+*Nov 2025 – Dec 2025*
 
-### FoodHub · OncoPredict
-- **FoodHub:** 50+ endpoints, AWS Cognito authentication, S3 image storage, centralized exception-handling middleware (ASP.NET Core, MySQL).
-- **OncoPredict:** compared logistic regression, KNN, SVM, and a PyTorch network for tumor classification, prioritizing low false negatives; Streamlit app (Python).
+- Completed practical AWS architecture training covering EC2, S3, RDS, IAM, and VPC networking.
+- Designed cloud environments with public/private subnets, route tables, security groups, and least-privilege IAM policies.
+- Applied Infrastructure as Code using Terraform.
+
+### Software Engineer Intern — Backend & DevOps | DEPI
+*Jun 2025 – Dec 2025*
+
+- Completed a seven-month ASP.NET full-stack development program.
+- Developed 20+ REST API endpoints secured using JWT and role-based authorization.
+- Implemented GitHub Actions CI/CD workflows across multiple environments.
+
+### Software Engineer Intern | Alexandria Petroleum Company
+*Summer 2025*
+
+- Developed and maintained ASP.NET Core REST APIs.
+- Worked with SQL Server schemas and database queries.
+
+### Freelance Technical Mentor
+*Oct 2024 – Present*
+
+- Mentored over 50 students in backend engineering, algorithms, probability, statistics, and data science.
+- Reviewed over 100 programming assignments.
 
 ---
 
-## Research
+## Research Experience
 
-- **Framework Integration and Wound-Image Evaluation for Multimodal Pre-Hospital Decision Support** — Alexandria University, research contributor (certificate awarded).
-- **Comparative Study of User-Centred Design in University Academic Portals** — co-author; interviews, a 50-participant survey, heuristic evaluation, and SUS benchmarking across three portals.
+**Framework Integration and Wound-Image Evaluation for Multimodal Pre-Hospital Decision Support**
+
+Alexandria University — Research Contributor
+
+- Investigated software architecture, backend and mobile technologies, and AI integration for emergency decision-support systems.
+- Contributed to technical research and framework integration requirements.
+
+**Comparative Study of User-Centred Design in University Academic Portals**
+
+Co-Author
+
+- Evaluated three academic portals using interviews, heuristic evaluation, and a 50-participant survey.
+- Applied System Usability Scale benchmarking to develop UX improvement recommendations.
 
 ---
 
 ## Education & Certifications
 
-- **B.Sc. Computer and Data Science** — Alexandria University (Oct 2023 – Expected Jun 2027)
-- **AWS Certified Cloud Practitioner** — issued Feb 2026, valid to Feb 2029
+- **B.Sc. in Computer and Data Science** — Alexandria University (Expected June 2027)
+- **AWS Certified Cloud Practitioner** — February 2026–February 2029
+- **EF SET English Certificate** — B2 Intermediate
 
-## Competitive Programming
+---
 
-- 2nd place, final round — Egyptian Olympiad in Computational Science (EOCS) 2025
-- 10th among ~70 teams in an ECPC edition; 13th in another
+## Competitive Programming & Achievements
+
+- **2nd Place** — Egyptian Olympiad in Computational Science (EOCS), Final Round, 2025.
+- **10th Place** among approximately 70 teams in an ECPC edition.
+- **13th Place** in another ECPC edition.
+- Mentored 50+ students in technical and mathematical subjects.
 
 ---
 
 ## Currently Exploring
 
-Agentic AI and RAG systems · Kafka-based event-driven design · Kubernetes and microservices
+**AI & LLMs:** Agentic AI · RAG · Tool Calling · Qwen · LoRA/QLoRA · LangGraph · PydanticAI
+
+**Data Science:** Pattern Discovery · Time-Series Forecasting · Statistical Learning · Explainable ML
+
+**Operations Research:** Linear Programming · Mixed-Integer Programming · Constraint Optimization · OR-Tools
+
+**Cloud & Systems:** Kubernetes · MLOps · LLMOps · Distributed Systems
 
 ---
 
-<p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=a7med3yad&show_icons=true&hide_border=true&theme=github_dark&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" alt="GitHub Statistics">
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=a7med3yad&layout=compact&theme=github_dark&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&hide_border=true" alt="Top Languages">
-</p>
+## GitHub Statistics
+
+GitHub profile: [a7med3yad](https://github.com/a7med3yad)
