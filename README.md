@@ -5,8 +5,7 @@
 
 Alexandria, Egypt · B.Sc. Computer & Data Science (2027) · AWS Certified Cloud Practitioner
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-LINKEDIN)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL@example.com)
+
 
 </div>
 
