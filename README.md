@@ -1,7 +1,7 @@
 <div align="center">
 
 # Ahmed Ibrahim Ayad
-**Computer Scientist · Systems & Applied AI Engineer · Researcher**
+**Data Scientist · Systems & Applied AI Engineer · Researcher**
 
 Alexandria, Egypt · B.Sc. Computer & Data Science (2027) · AWS Certified Cloud Practitioner
 
